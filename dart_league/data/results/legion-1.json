@@ -1,0 +1,18 @@
+{
+  "division": "legion-1",
+  "mode": "full",
+  "snapshot_fetched": "2026-07-14",
+  "updated": "2026-07-14",
+  "results": [
+    {"game_no": 1, "legs_a": 2, "legs_b": 1, "played_on": "2026-07-06", "played_week": 1, "played_slot": 1, "source": "dartconnect", "source_match_id": "6a4c3b9f54e80efd4fe92e70", "notes": ""},
+    {"game_no": 4, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-13", "played_week": 2, "played_slot": 2, "source": "dartconnect", "source_match_id": "6a55811ebb94b1bf1b4b4402", "notes": "Week 1 make-up"},
+    {"game_no": 5, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-06", "played_week": 1, "played_slot": 2, "source": "dartconnect", "source_match_id": "6a4c598354e80efd4fe961eb", "notes": ""},
+    {"game_no": 6, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-06", "played_week": 1, "played_slot": 3, "source": "dartconnect", "source_match_id": "6a4c543e54e80efd4fe95a3f", "notes": ""},
+    {"game_no": 7, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-06", "played_week": 1, "played_slot": 4, "source": "dartconnect", "source_match_id": "6a4c4c2954e80efd4fe94c14", "notes": "Played one week early"},
+    {"game_no": 8, "legs_a": 2, "legs_b": 0, "played_on": "2026-07-13", "played_week": 2, "played_slot": 3, "source": "dartconnect", "source_match_id": "6a558a31bb94b1bf1b4b5818", "notes": ""},
+    {"game_no": 9, "legs_a": 2, "legs_b": 0, "played_on": "2026-07-13", "played_week": 2, "played_slot": 5, "source": "dartconnect", "source_match_id": "6a55a65abb94b1bf1b4b826e", "notes": ""},
+    {"game_no": 11, "legs_a": 1, "legs_b": 2, "played_on": "2026-07-13", "played_week": 2, "played_slot": 4, "source": "dartconnect", "source_match_id": "6a55967cbb94b1bf1b4b6e9a", "notes": ""},
+    {"game_no": 14, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-13", "played_week": 2, "played_slot": 6, "source": "dartconnect", "source_match_id": "6a55a865bb94b1bf1b4b843e", "notes": "Played one week early"},
+    {"game_no": 22, "legs_a": 0, "legs_b": 2, "played_on": "2026-07-13", "played_week": 2, "played_slot": 1, "source": "dartconnect", "source_match_id": "6a557916bb94b1bf1b4b3268", "notes": "Second meeting, played early"}
+  ]
+}
